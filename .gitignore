@@ -1,0 +1,28 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.bak
+
+# ---- 本地环境与密钥 ----
+.env
+.env.*
+!.env.example
+web_app/backend/keys/*.txt
+!web_app/backend/keys/README.txt
+
+# ---- 前端 ----
+node_modules/
+dist/
+
+# ---- 发布包与工具产物 ----
+*.zip
+graphify-out/
+
+# ---- 数据库文件 ----
+*.mdf
+*.ldf
+
+# ---- IDE / 日志 ----
+.vscode/
+.idea/
+logs/
